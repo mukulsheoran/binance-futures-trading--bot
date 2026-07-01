@@ -1,0 +1,17 @@
+2026-07-01 23:30:23,905 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-07-01 23:30:24,139 - ERROR - Error: APIError(code=-2014): API-key format invalid.
+2026-07-01 23:30:24,139 - ERROR - APIError(code=-2014): API-key format invalid.
+2026-07-01 23:48:46,402 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-07-01 23:48:46,997 - INFO - Response: {'orderId': 18295829843, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJbb676bba977a17314484f5', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782929927138}
+2026-07-01 23:50:31,371 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-07-01 23:50:31,765 - INFO - Response: {'orderId': 18296106292, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ84e40ac826e7ecfa6f654e', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782930031893}
+2026-07-01 23:52:12,729 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.001, 30000.0
+2026-07-01 23:52:13,048 - ERROR - Error: APIError(code=-4024): Limit price can't be lower than 57113.29.
+2026-07-01 23:52:13,048 - ERROR - APIError(code=-4024): Limit price can't be lower than 57113.29.
+2026-07-01 23:53:58,075 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.001, 60000.0
+2026-07-01 23:53:58,330 - INFO - Response: {'orderId': 18296698611, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7489325759cc04621bb13b', 'price': '60000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782930238460}
+2026-07-01 23:54:06,403 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.001, 30000.0
+2026-07-01 23:54:06,597 - ERROR - Error: APIError(code=-4024): Limit price can't be lower than 57100.65.
+2026-07-01 23:54:06,597 - ERROR - APIError(code=-4024): Limit price can't be lower than 57100.65.
+2026-07-01 23:56:03,070 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.001, 60000.0
+2026-07-01 23:56:03,339 - INFO - Response: {'orderId': 18297033455, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7921590e77cf7f4d8298e8', 'price': '60000.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782930363473}
